@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 CAMBIO DESDE MAIN
+=======
+Cambio en la linea1 desde rama_B por Mariana Cardarelli
+>>>>>>> rama_B
